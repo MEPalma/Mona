@@ -1,5 +1,6 @@
+# Generated from mona/antlr/GramParser.g4 by ANTLR 4.13.2
 from antlr4 import *
-if __name__ is not None and "." in __name__:
+if "." in __name__:
     from .GramParser import GramParser
 else:
     from GramParser import GramParser
@@ -85,6 +86,24 @@ class GramParserListener(ParseTreeListener):
 
     # Exit a parse tree produced by GramParser#stmt_stmt_block.
     def exitStmt_stmt_block(self, ctx:GramParser.Stmt_stmt_blockContext):
+        pass
+
+
+    # Enter a parse tree produced by GramParser#stmt_spawn.
+    def enterStmt_spawn(self, ctx:GramParser.Stmt_spawnContext):
+        pass
+
+    # Exit a parse tree produced by GramParser#stmt_spawn.
+    def exitStmt_spawn(self, ctx:GramParser.Stmt_spawnContext):
+        pass
+
+
+    # Enter a parse tree produced by GramParser#stmt_join.
+    def enterStmt_join(self, ctx:GramParser.Stmt_joinContext):
+        pass
+
+    # Exit a parse tree produced by GramParser#stmt_join.
+    def exitStmt_join(self, ctx:GramParser.Stmt_joinContext):
         pass
 
 
@@ -304,12 +323,30 @@ class GramParserListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by GramParser#expr_spawn.
+    def enterExpr_spawn(self, ctx:GramParser.Expr_spawnContext):
+        pass
+
+    # Exit a parse tree produced by GramParser#expr_spawn.
+    def exitExpr_spawn(self, ctx:GramParser.Expr_spawnContext):
+        pass
+
+
     # Enter a parse tree produced by GramParser#bool_expr_binary.
     def enterBool_expr_binary(self, ctx:GramParser.Bool_expr_binaryContext):
         pass
 
     # Exit a parse tree produced by GramParser#bool_expr_binary.
     def exitBool_expr_binary(self, ctx:GramParser.Bool_expr_binaryContext):
+        pass
+
+
+    # Enter a parse tree produced by GramParser#expr_spawn_block.
+    def enterExpr_spawn_block(self, ctx:GramParser.Expr_spawn_blockContext):
+        pass
+
+    # Exit a parse tree produced by GramParser#expr_spawn_block.
+    def exitExpr_spawn_block(self, ctx:GramParser.Expr_spawn_blockContext):
         pass
 
 

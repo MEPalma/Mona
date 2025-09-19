@@ -12,5 +12,9 @@ class Program(Component):
 
     def _eval_body(self, env: Environment) -> None:
         super(Program, self)._eval_body(env=env)
+
         for stmt in self.stmts:
             stmt.eval(env=env)
+
+        env.wait_for_threads()
+           
